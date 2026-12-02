@@ -1,3 +1,4 @@
+# TODO[P3](dependencies): Align the transformers, diffusers and accelerate pins with the versions the training image installs and has verified with this code, so security advisories for this file match what actually runs.
 accelerate==0.30.0
 transformers==4.44.0
 diffusers[torch]==0.25.0
@@ -5,7 +6,6 @@ ftfy==6.1.1
 # albumentations==1.3.0
 opencv-python==4.8.1.78
 einops==0.7.0
-pytorch-lightning==1.9.0
 bitsandbytes==0.44.0
 prodigyopt==1.0
 lion-pytorch==0.0.6
